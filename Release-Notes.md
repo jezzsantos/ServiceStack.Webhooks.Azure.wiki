@@ -4,7 +4,7 @@ Significant upgrade to ServiceStack.Webhooks 1.5.1, which added delivery of resu
 
 ## Breaking Changes
 
-* Names of all configuration strings in Cloud configuration.
+* Names of some configuration strings in Cloud configuration.
 
 # 1.3.0 (04/03/2017)
 
