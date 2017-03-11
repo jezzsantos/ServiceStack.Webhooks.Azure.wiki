@@ -1,6 +1,10 @@
 # 1.4.0 (09/03/2017)
 
-Significant upgrade to ServiceStack.Webhooks 1.5.1, which added delivery of results, and refactored a bunch of core classes and interfaces.
+Significant upgrade to ServiceStack.Webhooks 1.5.1, which refactored a bunch of core classes and interfaces, and supports delivery results.
+
+## Improvements
+
+* Now reports deliver results back to `SubscriptionService`
 
 ## Breaking Changes
 
