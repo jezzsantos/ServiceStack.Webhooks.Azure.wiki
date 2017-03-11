@@ -8,7 +8,7 @@ Significant upgrade to ServiceStack.Webhooks 1.5.1, which refactored a bunch of 
 
 ## Breaking Changes
 
-* Names of some configuration strings in Cloud configuration.
+* Renamed some configuration strings in Cloud configuration.
 
 # 1.3.0 (04/03/2017)
 
