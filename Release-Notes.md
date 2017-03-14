@@ -1,3 +1,7 @@
+# 1.6.0 (14/03/2017)
+
+Upgrade to ServiceStack.Webhooks v1.6.0 and strong-named signed all assemblies.
+
 # 1.4.0 (09/03/2017)
 
 Significant upgrade to ServiceStack.Webhooks 1.5.1, which refactored a bunch of core classes and interfaces, and supports delivery results.
