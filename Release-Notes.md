@@ -1,4 +1,8 @@
-# 1.6.0 (14/03/2017)
+# 1.6.0 (15/03/2017)
+
+We now produce both signed and unsigned assemblies to different packages: ServiceStack.Webhooks.Azure and ServiceStack.Webhooks.Azure.Signed.
+
+# 1.5.1 (14/03/2017) (deleted)
 
 Upgrade to ServiceStack.Webhooks v1.6.0 and strong-named signed all assemblies.
 
