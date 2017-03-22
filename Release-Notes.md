@@ -1,3 +1,9 @@
+# 1.7.1 (22/03/2017)
+
+## Fixes
+
+* Fixed `CloudSettings` to load different values from configuration (i.e. Integer values)
+
 # 1.6.0 (15/03/2017)
 
 We now produce both signed and unsigned assemblies to different packages: ServiceStack.Webhooks.Azure and ServiceStack.Webhooks.Azure.Signed.
