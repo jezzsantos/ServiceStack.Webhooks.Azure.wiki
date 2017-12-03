@@ -1,3 +1,10 @@
+# 1.7.5 (04/12/2017)
+
+## Improvements
+
+* Upgraded to ServiceStack.Webhooks version 1.10.5.
+* Included `EventId` in stored delivery results
+
 # 1.7.3-4 (03/12/2017)
 
 ## Improvements
