@@ -1,3 +1,9 @@
+# 1.7.3-4 (03/12/2017)
+
+## Improvements
+
+* Most components that use `IAppSettings` now do it every use. (to support for example, multi-tenancy scenarios)
+
 # 1.7.1-2 (22/03/2017)
 
 ## Fixes
