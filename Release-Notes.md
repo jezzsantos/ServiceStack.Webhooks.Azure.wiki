@@ -1,3 +1,9 @@
+# 1.8.0 (11/08/2018)
+
+## Improvements
+
+* Upgraded to ServiceStack.Webhooks version 1.11.0.
+
 # 1.7.5 (04/12/2017)
 
 ## Improvements
