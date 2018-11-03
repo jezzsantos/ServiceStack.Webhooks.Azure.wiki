@@ -1,3 +1,11 @@
+# 2.0.0 (03/11/2018)
+
+# Improvements
+
+* Upgraded to .NET 4.6.2
+* Upgraded to ServiceStack 5.4.0.
+* Removed signed and unsigned assemblies, and replaces with a single signed version, following signing conventions from ServiceStack.
+
 # 1.8.0 (11/08/2018)
 
 ## Improvements
