@@ -1,3 +1,9 @@
+# 3.0.2 (29/02/2020)
+
+## Improvements
+
+* Added Stateless Service relay worker for Service fabric projects
+
 # 3.0.0 (18/01/2020)
 
 ## Improvements
